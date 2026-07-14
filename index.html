@@ -896,7 +896,7 @@
               <span>Certifiedexecutiveresumespecia@gmail.com</span>
             </div>
           </a>
-          <div class="channel disabled" id="teamsChannel">
+          <a class="channel" href="https://teams.live.com/l/invite/FDA5OfP-6K-a0cxNw?v=g1" target="_blank" rel="noopener">
             <div class="icon">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
                 <rect x="3" y="7" width="12" height="12" rx="2" fill="#E8C468"/>
@@ -906,10 +906,10 @@
             </div>
             <div class="meta">
               <strong>Microsoft Teams</strong>
-              <span id="teamsText">Link coming soon</span>
+              <span>Chat with me directly</span>
             </div>
-            <div class="status">Soon</div>
-          </div>
+            <div class="status">Open</div>
+          </a>
         </div>
       </div>
 
@@ -984,15 +984,6 @@
     });
   }, {threshold:0.15});
   revealEls.forEach(el => io.observe(el));
-
-  // Teams channel placeholder behaviour
-  const teamsChannel = document.getElementById('teamsChannel');
-  const teamsText = document.getElementById('teamsText');
-  teamsChannel.addEventListener('click', () => {
-    teamsText.textContent = 'Not linked yet, use email for now';
-    document.getElementById('fmessage').focus({preventScroll:false});
-    document.getElementById('contact').scrollIntoView({behavior:'smooth'});
-  });
 
   // Form submission via Formspree
   const form = document.getElementById('applyForm');
